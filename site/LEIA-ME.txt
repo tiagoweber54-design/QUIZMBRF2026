@@ -1,0 +1,4 @@
+Pasta publicada automaticamente no Cloudflare Pages (quiz1-mbrf.pages.dev).
+index.html  = o app do Quiz SEO
+_worker.js  = ponte para redes que bloqueiam o Firebase
+_routes.json = faz só a ponte (/fbp) passar pelo _worker.js
